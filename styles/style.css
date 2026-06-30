@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap');
+
+/* ── Reset & base ── */
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    background-color: #0D0F12;
+    color: #F7F8FA;
+}
+
+.stApp {
+    background-color: #0D0F12;
+}
+
+/* ── Hide Streamlit chrome ── */
+#MainMenu, footer, header { visibility: hidden; }
+.block-container {
+    padding: 0 !important;
+    max-width: 100% !important;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, #13151A 0%, #1A1040 60%, #0D0F12 100%);
+    border-bottom: 1px solid rgba(124, 92, 252, 0.2);
+    padding: 56px 64px 48px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -120px;
+    right: -120px;
+    width: 480px;
+    height: 480px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(124, 92, 252, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(124, 92, 252, 0.15);
+    border: 1px solid rgba(124, 92, 252, 0.4);
+    color: #A78BFA;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 100px;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(40px, 5vw, 64px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    color: #F7F8FA;
+    margin: 0 0 8px;
+}
+
+.hero-title span {
+    background: linear-gradient(90deg, #7C5CFC, #2DD4BF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 17px;
+    color: #8A8FA8;
+    max-width: 520px;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+/* ── Main content area ── */
+.content-area {
+    padding: 48px 64px;
+}
+
+/* ── Panel labels ── */
+.panel-label {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #7C5CFC;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.panel-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: rgba(124, 92, 252, 0.2);
+}
+
+/* ── Text areas ── */
+.stTextArea > label { display: none !important; }
+
+.stTextArea textarea {
+    background: #13151A !important;
+    border: 1.5px solid #1F2230 !important;
+    border-radius: 12px !important;
+    color: #D4D8E8 !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.7 !important;
+    padding: 16px !important;
+    resize: vertical !important;
+    transition: border-color 0.2s ease !important;
+}
+
+.stTextArea textarea:focus {
+    border-color: #7C5CFC !important;
+    box-shadow: 0 0 0 3px rgba(124, 92, 252, 0.12) !important;
+    outline: none !important;
+}
+
+.stTextArea textarea::placeholder {
+    color: #3C4055 !important;
+}
+
+/* ── Analyze button ── */
+.stButton > button {
+    background: linear-gradient(135deg, #7C5CFC, #6040D4) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    color: #fff !important;
+    font-family: 'Space Grotesk', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.01em !important;
+    padding: 16px 32px !important;
+    width: 100% !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 4px 24px rgba(124, 92, 252, 0.3) !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 8px 32px rgba(124, 92, 252, 0.45) !important;
+    background: linear-gradient(135deg, #8B6DFF, #7C5CFC) !important;
+}
+
+.stButton > button:active {
+    transform: translateY(0) !important;
+}
+
+/* ── Divider ── */
+.custom-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(124, 92, 252, 0.3), transparent);
+    margin: 48px 0;
+}
+
+/* ── Score ring section ── */
+.score-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 24px;
+    background: #13151A;
+    border: 1px solid #1F2230;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.score-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 0%, rgba(124, 92, 252, 0.07) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+/* ── Result cards ── */
+.result-card {
+    background: #13151A;
+    border: 1px solid #1F2230;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 16px;
+    transition: border-color 0.2s;
+}
+
+.result-card:hover {
+    border-color: rgba(124, 92, 252, 0.3);
+}
+
+.card-header {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-header.green  { color: #2DD4BF; }
+.card-header.violet { color: #A78BFA; }
+.card-header.amber  { color: #F59E0B; }
+.card-header.red    { color: #F87171; }
+
+/* ── Tags ── */
+.tag {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin: 3px;
+    font-family: 'Inter', sans-serif;
+}
+
+.tag-green  { background: rgba(45, 212, 191, 0.1);  color: #2DD4BF; border: 1px solid rgba(45, 212, 191, 0.25); }
+.tag-violet { background: rgba(167, 139, 250, 0.1); color: #A78BFA; border: 1px solid rgba(167, 139, 250, 0.25); }
+.tag-amber  { background: rgba(245, 158, 11, 0.1);  color: #F59E0B; border: 1px solid rgba(245, 158, 11, 0.25); }
+.tag-red    { background: rgba(248, 113, 113, 0.1); color: #F87171; border: 1px solid rgba(248, 113, 113, 0.25); }
+
+/* ── Prose block ── */
+.prose-block {
+    background: #0D0F12;
+    border-left: 3px solid #7C5CFC;
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    font-size: 14px;
+    color: #C4C8DC;
+    line-height: 1.75;
+    margin-top: 8px;
+}
+
+/* ── Bullet items ── */
+.bullet-item {
+    background: #0D0F12;
+    border: 1px solid rgba(124, 92, 252, 0.2);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #C4C8DC;
+    line-height: 1.65;
+    margin-bottom: 8px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.bullet-dot {
+    color: #7C5CFC;
+    font-weight: 700;
+    margin-top: 1px;
+    flex-shrink: 0;
+}
+
+/* ── Section label (inline headings for results) ── */
+.section-label {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #7C5CFC;
+    margin-bottom: 12px;
+}
+
+/* ── Alerts ── */
+.stAlert > div {
+    background: rgba(245, 158, 11, 0.08) !important;
+    border: 1px solid rgba(245, 158, 11, 0.3) !important;
+    color: #F59E0B !important;
+    border-radius: 10px !important;
+}
+
+/* ── Spinner ── */
+.stSpinner > div {
+    border-top-color: #7C5CFC !important;
+}
