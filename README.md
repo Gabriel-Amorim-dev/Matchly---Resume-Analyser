@@ -39,6 +39,8 @@ Built as a modern Streamlit application with a modular architecture that separat
 
 > ![Matchly Demo](assets/Matchly.png)
 
+> [Demo Link](https://matchly---resume-analyser.streamlit.app/) 
+
 ---
 
 ## 🛠 Tech Stack
